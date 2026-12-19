@@ -1,4 +1,4 @@
-"""Publication-grade vector figure suite for Physica A manuscript.
+"""Publication-grade vector figure suite for the Mathematics and Computers in Simulation (MATCOM) manuscript.
 
 Generates pure vector PDFs (pdf.fonttype=42, zero Type 3, zero raster images)
 plus 300-DPI PNG previews strictly from frozen verified CSV/JSON artifacts:
@@ -125,13 +125,13 @@ def read_panelA(path: Path) -> dict[str, dict[str, tuple[float, float]]]:
     return out
 
 
-def save_vec(fig, name: str, title: str, tight=True) -> None:
+def save_vec(fig, name: str, title: str, tight=True, pad_inches: float = 0.06) -> None:
     pdf = OUT_DIR / f"{name}.pdf"
     png = PREV_DIR / f"{name}.png"
     kw = dict(metadata={"Title": title, "CreationDate": None, "ModDate": None})
     if tight:
-        fig.savefig(pdf, format="pdf", bbox_inches="tight", pad_inches=0.06, **kw)
-        fig.savefig(png, format="png", dpi=300, bbox_inches="tight", pad_inches=0.06)
+        fig.savefig(pdf, format="pdf", bbox_inches="tight", pad_inches=pad_inches, **kw)
+        fig.savefig(png, format="png", dpi=300, bbox_inches="tight", pad_inches=pad_inches)
     else:
         fig.savefig(pdf, format="pdf", **kw)
         fig.savefig(png, format="png", dpi=300)
@@ -188,7 +188,7 @@ def build_figure4() -> None:
 
     ax_a.annotate("", xy=(0 - w/2, 85.2), xytext=(2 - w/2, 85.2),
                   arrowprops=dict(arrowstyle="<->", color=PAL["cbb"], lw=1.0))
-    ax_a.text(1 - w/2, 85.9, "+5.3 pp (1m) / +9.4 pp (15m)\nclustering relief (6/6 dates)",
+    ax_a.text(1 - w/2, 85.9, "+5.3 pp (1m, 6/6 dates)\n+9.4 pp (15m, single-month)",
               ha="center", va="bottom", fontsize=6.7, color="#007A59", fontweight="medium")
     ax_a.annotate("", xy=(1 - w/2, 91.6), xytext=(4.5, 91.6),
                   arrowprops=dict(arrowstyle="<->", color=PAL["tgbm"], lw=1.0))
@@ -579,7 +579,7 @@ def build_figure8() -> None:
     ax2.yaxis.set_major_formatter(FuncFormatter(lambda y, _: f"{y:g}"))
     ax2.legend(loc="upper left", frameon=True, facecolor="white", edgecolor="#D0D7DE", fontsize=6.6, handlelength=1.9)
 
-    save_vec(fig, "Figure8", "Four-tier computational scaling on repeated and contiguous 10,000-bar real BTCUSDT")
+    save_vec(fig, "Figure8", "Four-tier computational scaling on repeated and contiguous 10,000-bar real BTCUSDT", pad_inches=0.11)
 
 
 # ---------------------------------------------------------------------------

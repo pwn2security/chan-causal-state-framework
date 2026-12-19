@@ -1,8 +1,8 @@
 {
   "name": "chan-causal-state-framework",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "module",
-  "description": "Auditable causal discrete-time hybrid-state transducer for Chan Theory (Physica A companion reproducibility artifact, Release v2.0.0).",
+  "description": "Auditable causal discrete-time hybrid dynamical framework for multiscale financial time-series modeling and simulation based on Chan Theory (Mathematics and Computers in Simulation companion reproducibility artifact, Release v2.1.0).",
   "license": "MIT",
   "engines": {
     "node": ">=20.0.0"

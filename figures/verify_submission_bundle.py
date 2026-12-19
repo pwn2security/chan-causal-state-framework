@@ -1,4 +1,4 @@
-"""Comprehensive end-to-end Physica A submission bundle verifier (8-figure main + 3-figure supplement)."""
+"""Comprehensive end-to-end Mathematics and Computers in Simulation (MATCOM) submission bundle verifier (8-figure main + 3-figure supplement)."""
 from __future__ import annotations
 
 import argparse
@@ -9,7 +9,7 @@ from pathlib import Path
 import pymupdf
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_BASE = Path(os.environ.get("CT_MANUSCRIPT_DIR", str(REPO_ROOT.parent / "physicaA")))
+DEFAULT_BASE = Path(os.environ.get("CT_MANUSCRIPT_DIR", str(REPO_ROOT.parent / "matcom")))
 
 
 def count_cols(spec: str) -> int:
@@ -37,7 +37,7 @@ def audit_tables(tex: str, name: str) -> int:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Verify Physica A LaTeX manuscript, figures, tables, and citations.")
+    ap = argparse.ArgumentParser(description="Verify MATCOM LaTeX manuscript, figures, tables, and citations.")
     ap.add_argument("--manuscript-dir", type=Path, default=DEFAULT_BASE)
     args = ap.parse_args()
     BASE = args.manuscript_dir.resolve()

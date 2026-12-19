@@ -1,11 +1,11 @@
-# Hierarchical Hybrid State-Space Framework for Chan Theory (`CT-Core-Parser-R1.0.4`)
+# Causal Hybrid State-Space Framework for Multiscale Financial Time-Series Modeling and Simulation (`CT-Core-Parser-R1.0.4`)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24580630.svg)](https://doi.org/10.5281/zenodo.24580630)
 
-Companion source code, formal rule contracts, offline zero-data verification suite, official Binance Data Vision crawlers and deterministic aggregation scripts, and reproducible econophysics benchmark scripts for:
+Companion source code, formal rule contracts, offline zero-data verification suite, official Binance Data Vision crawlers and deterministic aggregation scripts, and reproducible stochastic simulation & algorithmic-verification scripts for:
 
-> **A Hierarchical Hybrid State-Space Framework for Financial Market Structure Analysis Based on Chan Theory**
-> Yuting Wang, Jun Zeng\*, Peng Cheng — *Physica A: Statistical Mechanics and its Applications* (`Release v2.0.0`)
+> **A Causal Hybrid State-Space Framework for Multiscale Financial Time-Series Modeling and Simulation Based on Chan Theory**
+> Yuting Wang, Jun Zeng\*, Peng Cheng — *Mathematics and Computers in Simulation* (`Release v2.1.0`)
 
 ---
 
@@ -106,6 +106,8 @@ For the 14-window cross-implementation counterfactuals (Section 4.4, Table 6) ag
 
 ---
 
-## License
+## Funding & License
+
+This work was partially supported by the General Project of the Natural Science Foundation of Chongqing (Grant No. CSTB2026NSCQ-GPX1149).
 
 Released under the [MIT License](LICENSE). Raw exchange market data are excluded from redistribution in accordance with Binance historical-data terms.
