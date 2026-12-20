@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this parser prototype, rule contracts, or validation scripts, please cite the accompanying article."
 type: software
-title: "A Causal Hybrid State-Space Framework for Multiscale Financial Time-Series Modeling and Simulation Based on Chan Theory (Companion Code & Verification Suite)"
+title: "Causal Multiscale Segmentation of Financial Time Series: A Discrete-Time Hybrid-State Framework and Stochastic Simulation Study (Companion Code & Verification Suite)"
 version: "2.1.0"
-date-released: "2026-12-19"
+date-released: "2026-12-20"
 license: MIT
-doi: "10.5281/zenodo.24580630"
+doi: "10.5281/zenodo.25410301"
 repository-code: "https://github.com/pwn2security/chan-causal-state-framework"
-url: "https://doi.org/10.5281/zenodo.24580630"
+url: "https://doi.org/10.5281/zenodo.25410301"
 authors:
   - family-names: Wang
     given-names: Yuting
